@@ -9,10 +9,13 @@ generates the data and writes the report.
 
 **All data is synthetic.** It describes a fictional bicycle components group
 (the same company as in [fpa-variance-forecast](https://github.com/Lacomax/fpa-variance-forecast))
-with three legal entities: DE01 and AT01 in EUR, CH01 in CHF. No real company
-data is used.
+with three legal entities: DE01 and AT01 in EUR, CH01 in CHF. The two demos
+generate their figures independently, so the numbers do not tie out between
+them. No real company data is used.
 
-![Close cockpit](reports/figures/dashboard.png)
+![Close cockpit](reports/figures/cockpit_top.png)
+
+The top of the close cockpit; the [full page](reports/figures/dashboard.png) adds the open-item list and the trends.
 
 ## The idea
 
@@ -88,7 +91,7 @@ agree with the exception list.
 
 ## Run it
 
-Python 3.11 or later (CI runs on 3.12 and 3.13).
+Python 3.11 or later (CI runs on 3.11, 3.12 and 3.13).
 
 ```bash
 python -m venv .venv
