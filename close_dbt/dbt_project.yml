@@ -1,0 +1,31 @@
+name: month_end_close
+version: "1.0.0"
+profile: month_end_close
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+
+vars:
+  raw_dir: "../build/raw"            # overridden by close_demo with an absolute path
+  as_of_date: "2026-12-10"           # day the close status is assessed
+  ledger_cutoff_workday: 3           # entries for a period created after this workday are late
+  approval_limit: 50000              # manual journals at or above need a second approval
+  limit_band: 0.95                   # share of the limit from which a manual journal is "just under"
+  round_amount_floor: 10000          # round manual amounts from this size are flagged
+  tolerance: 1.00                    # reconciliation differences up to this amount are rounding
+
+models:
+  month_end_close:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    controls:
+      +materialized: table
+    marts:
+      +materialized: table
+
+flags:
+  send_anonymous_usage_stats: false

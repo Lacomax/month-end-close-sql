@@ -1,0 +1,7 @@
+dbt-core>=1.12
+dbt-duckdb>=1.12
+duckdb>=1.3
+pandas>=2.2
+numpy>=1.26
+plotly>=6
+pytest>=8

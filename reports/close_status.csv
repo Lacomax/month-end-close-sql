@@ -1,0 +1,364 @@
+period,entity,control_id,control_name,area,items_checked,exceptions,exception_amount_eur,status
+2026-01,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-01,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-01,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-01,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-01,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,136,0,0.00,pass
+2026-01,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-01,AT01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-01,AT01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-01,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-01,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-01,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-01,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-01,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,94,0,0.00,pass
+2026-01,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-01,CH01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-01,CH01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-01,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-01,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-01,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,1,0,0.00,pass
+2026-01,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-01,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-01,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,288,0,0.00,pass
+2026-01,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-01,DE01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-01,DE01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-02,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-02,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-02,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-02,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-02,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,84,0,0.00,pass
+2026-02,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-02,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-02,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,216,0,0.00,pass
+2026-02,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-02,AT01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-02,AT01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-02,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-02,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-02,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-02,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-02,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,51,0,0.00,pass
+2026-02,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-02,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-02,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,143,0,0.00,pass
+2026-02,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-02,CH01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-02,CH01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-02,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-02,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-02,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-02,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-02,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,154,0,0.00,pass
+2026-02,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-02,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-02,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,441,0,0.00,pass
+2026-02,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-02,DE01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-02,DE01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-03,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-03,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-03,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-03,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-03,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,122,0,0.00,pass
+2026-03,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-03,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-03,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,255,0,0.00,pass
+2026-03,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-03,AT01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-03,AT01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-03,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-03,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-03,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-03,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-03,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,99,0,0.00,pass
+2026-03,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-03,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-03,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,192,0,0.00,pass
+2026-03,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-03,CH01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-03,CH01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-03,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-03,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-03,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-03,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-03,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,306,0,0.00,pass
+2026-03,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-03,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-03,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,593,0,0.00,pass
+2026-03,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-03,DE01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-03,DE01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-04,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-04,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-04,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-04,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-04,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,133,0,0.00,pass
+2026-04,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-04,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-04,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,266,0,0.00,pass
+2026-04,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-04,AT01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-04,AT01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-04,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-04,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-04,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-04,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-04,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,78,0,0.00,pass
+2026-04,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-04,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-04,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,169,0,0.00,pass
+2026-04,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-04,CH01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-04,CH01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-04,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-04,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-04,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-04,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-04,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,278,0,0.00,pass
+2026-04,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-04,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-04,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,563,0,0.00,pass
+2026-04,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-04,DE01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-04,DE01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-05,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-05,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-05,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-05,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-05,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,115,0,0.00,pass
+2026-05,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-05,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-05,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,247,0,0.00,pass
+2026-05,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-05,AT01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-05,AT01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-05,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-05,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-05,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-05,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-05,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,81,0,0.00,pass
+2026-05,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-05,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-05,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,173,0,0.00,pass
+2026-05,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-05,CH01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-05,CH01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-05,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-05,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-05,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-05,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-05,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,278,0,0.00,pass
+2026-05,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-05,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-05,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,565,0,0.00,pass
+2026-05,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-05,DE01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-05,DE01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-06,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-06,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-06,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-06,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-06,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,130,0,0.00,pass
+2026-06,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-06,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-06,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,262,0,0.00,pass
+2026-06,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-06,AT01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-06,AT01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-06,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-06,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-06,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-06,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-06,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,92,0,0.00,pass
+2026-06,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-06,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-06,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,183,0,0.00,pass
+2026-06,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-06,CH01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-06,CH01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-06,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-06,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-06,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-06,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-06,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,286,0,0.00,pass
+2026-06,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-06,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-06,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,572,0,0.00,pass
+2026-06,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-06,DE01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-06,DE01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-07,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-07,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-07,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-07,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-07,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,140,0,0.00,pass
+2026-07,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-07,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-07,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,273,0,0.00,pass
+2026-07,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-07,AT01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-07,AT01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-07,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-07,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-07,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-07,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-07,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,92,0,0.00,pass
+2026-07,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-07,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-07,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,185,0,0.00,pass
+2026-07,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-07,CH01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-07,CH01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-07,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-07,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-07,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-07,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-07,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,287,0,0.00,pass
+2026-07,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-07,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-07,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,572,0,0.00,pass
+2026-07,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-07,DE01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-07,DE01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-08,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-08,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-08,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-08,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-08,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,112,0,0.00,pass
+2026-08,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-08,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-08,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,245,0,0.00,pass
+2026-08,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-08,AT01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-08,AT01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-08,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-08,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-08,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-08,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-08,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,79,0,0.00,pass
+2026-08,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-08,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-08,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,171,0,0.00,pass
+2026-08,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-08,CH01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-08,CH01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-08,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-08,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-08,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-08,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-08,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,280,0,0.00,pass
+2026-08,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-08,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-08,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,565,0,0.00,pass
+2026-08,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-08,DE01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-08,DE01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-09,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-09,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-09,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-09,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-09,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,133,0,0.00,pass
+2026-09,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-09,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-09,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,265,0,0.00,pass
+2026-09,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-09,AT01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-09,AT01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-09,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-09,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-09,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-09,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-09,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,82,0,0.00,pass
+2026-09,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-09,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-09,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,174,0,0.00,pass
+2026-09,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-09,CH01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-09,CH01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-09,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-09,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-09,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-09,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-09,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,259,0,0.00,pass
+2026-09,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-09,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-09,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,545,0,0.00,pass
+2026-09,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,3,0,0.00,pass
+2026-09,DE01,JE-ROUND,Large round manual journals,Journal review,3,0,0.00,pass
+2026-09,DE01,JE-WKND,Manual journals on weekends,Journal review,3,0,0.00,pass
+2026-10,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-10,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-10,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-10,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-10,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,119,0,0.00,pass
+2026-10,AT01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-10,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-10,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,253,0,0.00,pass
+2026-10,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-10,AT01,JE-ROUND,Large round manual journals,Journal review,4,0,0.00,pass
+2026-10,AT01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-10,CH01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-10,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,36,0,0.00,pass
+2026-10,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-10,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-10,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,82,0,0.00,pass
+2026-10,CH01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-10,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-10,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,173,0,0.00,pass
+2026-10,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-10,CH01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-10,CH01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-10,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-10,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,118,0,0.00,pass
+2026-10,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-10,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-10,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,297,0,0.00,pass
+2026-10,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-10,DE01,IC-REC,Intercompany matching,Reconciliation,2,0,0.00,pass
+2026-10,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,582,0,0.00,pass
+2026-10,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,2,0,0.00,pass
+2026-10,DE01,JE-ROUND,Large round manual journals,Journal review,2,0,0.00,pass
+2026-10,DE01,JE-WKND,Manual journals on weekends,Journal review,2,0,0.00,pass
+2026-11,AT01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-11,AT01,AP-DUP,Duplicate supplier invoices,Accuracy,53,0,0.00,pass
+2026-11,AT01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-11,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,1,18734.20,fail
+2026-11,AT01,BANK-REC,Bank statement vs ledger,Reconciliation,138,0,0.00,pass
+2026-11,AT01,CAL-LATE,Close tasks on time,Close calendar,8,1,0.00,fail
+2026-11,AT01,IC-REC,Intercompany matching,Reconciliation,1,0,0.00,pass
+2026-11,AT01,JE-LATE,Entries after the ledger cut-off,Journal review,273,0,0.00,pass
+2026-11,AT01,JE-LIMIT,Manual journals just under the approval limit,Journal review,5,0,0.00,pass
+2026-11,AT01,JE-ROUND,Large round manual journals,Journal review,5,0,0.00,pass
+2026-11,AT01,JE-WKND,Manual journals on weekends,Journal review,5,1,3412.17,fail
+2026-11,CH01,ACCR,Recurring costs posted,Completeness,3,1,13407.53,fail
+2026-11,CH01,AP-DUP,Duplicate supplier invoices,Accuracy,35,0,0.00,pass
+2026-11,CH01,AP-REC,Payables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-11,CH01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-11,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,86,1,90.22,fail
+2026-11,CH01,CAL-LATE,Close tasks on time,Close calendar,8,1,0.00,fail
+2026-11,CH01,IC-REC,Intercompany matching,Reconciliation,0,0,0.00,pass
+2026-11,CH01,JE-LATE,Entries after the ledger cut-off,Journal review,176,0,0.00,pass
+2026-11,CH01,JE-LIMIT,Manual journals just under the approval limit,Journal review,4,0,0.00,pass
+2026-11,CH01,JE-ROUND,Large round manual journals,Journal review,4,1,31326.00,fail
+2026-11,CH01,JE-WKND,Manual journals on weekends,Journal review,4,0,0.00,pass
+2026-11,DE01,ACCR,Recurring costs posted,Completeness,3,0,0.00,pass
+2026-11,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,120,1,23418.75,fail
+2026-11,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,1,1,15312.40,fail
+2026-11,DE01,AR-REC,Receivables subledger vs ledger,Reconciliation,1,0,0.00,pass
+2026-11,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,287,1,90.00,fail
+2026-11,DE01,CAL-LATE,Close tasks on time,Close calendar,8,0,0.00,pass
+2026-11,DE01,IC-REC,Intercompany matching,Reconciliation,2,2,24500.00,fail
+2026-11,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,578,1,7425.60,fail
+2026-11,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,5,1,49850.00,fail
+2026-11,DE01,JE-ROUND,Large round manual journals,Journal review,5,0,0.00,pass
+2026-11,DE01,JE-WKND,Manual journals on weekends,Journal review,5,0,0.00,pass

@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: mart_control_results
+    description: Every item every close control checked, pass or exception.
+    columns:
+      - name: control_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('controls'), field: control_id}
+  - name: mart_close_exceptions
+    description: The open items the close team has to clear, largest first.
+  - name: mart_close_status
+    description: Close cockpit, one row per period, entity and control.
+    columns:
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["pass", "fail"]}
+  - name: mart_pnl_group
+    description: Group P&L in EUR after intercompany elimination.
+  - name: mart_kpis
+    description: Monthly KPIs per entity and for the group.

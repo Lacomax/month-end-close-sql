@@ -1,0 +1,12 @@
+control_id,control_name,area,description
+AR-REC,Receivables subledger vs ledger,Reconciliation,Closing balance of the receivables subledger agrees with account 1200
+AP-REC,Payables subledger vs ledger,Reconciliation,Closing balance of the payables subledger agrees with account 2000
+BANK-REC,Bank statement vs ledger,Reconciliation,Every bank movement is booked with the same amount and every booking is on the statement
+IC-REC,Intercompany matching,Reconciliation,Seller and buyer book each intercompany document with the same amount
+ACCR,Recurring costs posted,Completeness,Every scheduled recurring cost has a posting in the period
+AP-DUP,Duplicate supplier invoices,Accuracy,The same supplier invoice number and amount is entered only once
+JE-WKND,Manual journals on weekends,Journal review,Manual journals are posted on workdays
+JE-LIMIT,Manual journals just under the approval limit,Journal review,No manual journal sits just below the second-approval limit
+JE-ROUND,Large round manual journals,Journal review,Large manual journals with round amounts are reviewed
+JE-LATE,Entries after the ledger cut-off,Journal review,No entry for the period is created after the cut-off workday
+CAL-LATE,Close tasks on time,Close calendar,Every close task is signed off by its due workday

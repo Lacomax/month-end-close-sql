@@ -1,0 +1,7 @@
+month_end_close:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('CLOSE_DUCKDB', '../build/close.duckdb') }}"
+      threads: 4

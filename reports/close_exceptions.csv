@@ -1,0 +1,15 @@
+period,entity,control_id,control_name,area,object_ref,currency,amount_local,amount_eur,detail
+2026-11,AT01,AR-REC,Receivables subledger vs ledger,Reconciliation,1200,EUR,-18734.20,-18734.20,"ledger 898,194.28, subledger 916,928.48"
+2026-11,AT01,CAL-LATE,Close tasks on time,Close calendar,2026-11-AT01-T04,,0.00,0.00,"Intercompany confirmation: due workday 2, still open"
+2026-11,AT01,JE-WKND,Manual journals on weekends,Journal review,JE015148,EUR,3412.17,3412.17,GL-AT01-2 posted on Sunday 2026-11-15
+2026-11,CH01,ACCR,Recurring costs posted,Completeness,LANDLORD-CH01,CHF,12840.00,13407.53,Office and warehouse rent missing
+2026-11,CH01,BANK-REC,Bank statement vs ledger,Reconciliation,FEE-CH01-2611,CHF,86.40,90.22,"on the statement, not booked"
+2026-11,CH01,CAL-LATE,Close tasks on time,Close calendar,2026-11-CH01-T03,,0.00,0.00,"Bank reconciliation: due workday 2, done workday 6"
+2026-11,CH01,JE-ROUND,Large round manual journals,Journal review,JE015150,CHF,30000.00,31326.00,"GL-CH01-1: Provision consulting 30,000.00"
+2026-11,DE01,AP-DUP,Duplicate supplier invoices,Accuracy,V-1007-88412,EUR,23418.75,23418.75,V-1007 invoice entered again as AP-DE01-DUP2
+2026-11,DE01,AP-REC,Payables subledger vs ledger,Reconciliation,2000,EUR,15312.40,15312.40,"ledger 946,588.50, subledger 931,276.10"
+2026-11,DE01,BANK-REC,Bank statement vs ledger,Reconciliation,RC-DE01-TYPO,EUR,90.00,90.00,"ledger 12,430.50, bank 12,340.50"
+2026-11,DE01,IC-REC,Intercompany matching,Reconciliation,IC-DE01-CH01-11,EUR,21500.00,21500.00,CH01 has not booked it
+2026-11,DE01,IC-REC,Intercompany matching,Reconciliation,IC-DE01-AT01-11,EUR,3000.00,3000.00,"seller 48,000.00, AT01 45,000.00"
+2026-11,DE01,JE-LATE,Entries after the ledger cut-off,Journal review,JE015151,EUR,7425.60,7425.60,ACCRUAL entry created 2026-12-07 11:20
+2026-11,DE01,JE-LIMIT,Manual journals just under the approval limit,Journal review,JE015149,EUR,49850.00,49850.00,"GL-DE01-2: 49,850.00 against a limit of 50,000"

@@ -1,0 +1,10 @@
+[project]
+name = "close-demo"
+version = "0.1.0"
+description = "Month-end close in SQL: reconciliations, journal review and a close cockpit on synthetic ERP data (dbt + DuckDB)"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

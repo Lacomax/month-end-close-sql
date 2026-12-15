@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: stg_entities
+    columns:
+      - name: entity
+        data_tests: [unique, not_null]
+      - name: currency
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["EUR", "CHF"]}
+  - name: stg_accounts
+    columns:
+      - name: account
+        data_tests: [unique, not_null]
+      - name: statement
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["balance", "pnl"]}
+  - name: stg_gl_lines
+    description: General ledger lines, one row per debit or credit line of a journal entry.
+    columns:
+      - name: line_key
+        data_tests: [unique, not_null]
+      - name: entry_id
+        data_tests: [not_null]
+      - name: entity
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_entities'), field: entity}
+      - name: account
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_accounts'), field: account}
+      - name: source
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["OPENING", "AR", "AP", "BANK", "PAYROLL", "DEPRECIATION", "ACCRUAL", "MANUAL", "IC"]
+  - name: stg_ar_items
+    columns:
+      - name: document_ref
+        data_tests: [unique, not_null]
+      - name: doc_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["invoice", "receipt"]}
+  - name: stg_ap_items
+    columns:
+      - name: document_ref
+        data_tests: [unique, not_null]
+      - name: doc_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["invoice", "payment"]}
+  - name: stg_bank_lines
+    columns:
+      - name: statement_line_id
+        data_tests: [unique, not_null]
+  - name: stg_close_tasks
+    columns:
+      - name: task_id
+        data_tests: [unique, not_null]

@@ -1,0 +1,20 @@
+select
+    entry_id,
+    cast(line_no as integer) as line_no,
+    entry_id || '-' || line_no as line_key,
+    entity,
+    period,
+    cast(posting_date as date) as posting_date,
+    cast(created_at as timestamp) as created_at,
+    source,
+    account,
+    nullif(partner_id, '') as partner_id,
+    document_ref,
+    doc_currency,
+    cast(doc_amount as decimal(18, 2)) as doc_amount,
+    cast(debit as decimal(18, 2)) as debit,
+    cast(credit as decimal(18, 2)) as credit,
+    cast(debit as decimal(18, 2)) - cast(credit as decimal(18, 2)) as amount,
+    user_id,
+    description
+from {{ raw('gl_lines') }}
