@@ -165,8 +165,9 @@ def build(marts: dict[str, pd.DataFrame], period: str, as_of: str, out: Path) ->
                                 hovertemplate="%{y:.1f} days"))
     _layout(f3, "DSO by entity, days")
 
-    charts = [fig.to_html(full_html=False, include_plotlyjs=False, config={"displayModeBar": False})
-              for fig in (f1, f2, f3)]
+    charts = [fig.to_html(full_html=False, include_plotlyjs=False, div_id=f"chart-{i}",
+                          config={"displayModeBar": False})
+              for i, fig in enumerate((f1, f2, f3), start=1)]
     note_open = (f"<p class='note'>{', '.join(open_entities)} has no November point: a close task is still "
                  f"open.</p>" if open_entities else "")
 
